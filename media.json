@@ -1,0 +1,83 @@
+[
+  {
+    "page": 2,
+    "x": 0.3579,
+    "y": 0.1765,
+    "w": 0.2842,
+    "h": 0.3,
+    "src": "media/cubes.mp4",
+    "fit": "cover"
+  },
+  {
+    "page": 3,
+    "x": 0.3565,
+    "y": 0.1806,
+    "w": 0.2119,
+    "h": 0.2827,
+    "src": "media/pointcloud.mp4",
+    "fit": "cover"
+  },
+  {
+    "page": 4,
+    "x": 0.6694,
+    "y": 0.6572,
+    "w": 0.2842,
+    "h": 0.204,
+    "src": "media/product.mp4",
+    "fit": "cover"
+  },
+  {
+    "page": 6,
+    "x": 0.53,
+    "y": 0.17,
+    "w": 0.4236,
+    "h": 0.3485,
+    "src": "media/deadeye.mp4",
+    "fit": "cover"
+  },
+  {
+    "page": 7,
+    "x": 0.6694,
+    "y": 0.1765,
+    "w": 0.2842,
+    "h": 0.6847,
+    "src": "media/toon.mp4",
+    "fit": "cover"
+  },
+  {
+    "page": 9,
+    "x": 0.5771,
+    "y": 0.1726,
+    "w": 0.3765,
+    "h": 0.2741,
+    "src": "media/ibl.mp4",
+    "fit": "cover"
+  },
+  {
+    "page": 10,
+    "x": 0.7271,
+    "y": 0.17,
+    "w": 0.17,
+    "h": 0.22,
+    "src": "media/voxelsize.mp4",
+    "fit": "cover"
+  },
+  {
+    "page": 10,
+    "x": 0.7271,
+    "y": 0.448,
+    "w": 0.17,
+    "h": 0.22,
+    "src": "media/curvradius.mp4",
+    "fit": "cover"
+  },
+  {
+    "page": 10,
+    "x": 0.6765,
+    "y": 0.735,
+    "w": 0.27,
+    "h": 0.1363,
+    "src": "media/explosion_strip.mp4",
+    "fit": "cover"
+  }
+]
